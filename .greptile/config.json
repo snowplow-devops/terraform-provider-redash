@@ -1,0 +1,24 @@
+{
+  "autoApprove": {
+    "enabled": true,
+    "riskCeiling": "low",
+    "filters": {
+      "excludePaths": [
+        ".greptile/**",
+        ".github/**",
+        "CODEOWNERS",
+        ".github/CODEOWNERS",
+        "docs/CODEOWNERS",
+        "**/.goreleaser.yml",
+        "**/.goreleaser.yaml",
+        ".golangci.yml",
+        "go.mod",
+        "go.sum",
+        "Makefile",
+        "VERSION",
+        "CLAUDE.md",
+        "AGENTS.md"
+      ]
+    }
+  }
+}

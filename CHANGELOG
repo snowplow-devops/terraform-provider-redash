@@ -1,3 +1,10 @@
+Version 0.9.2 (2026-12-16)
+--------------------------
+Run releases from a protected environment (#58)
+Restrict Github Actions token permissions (#58)
+Pin GoReleaser by hash and stop using shared caches in the release workflow (#58)
+Add Greptile rules so release, build and dependency changes always need a human review (#58)
+
 Version 0.9.1 (2026-11-21)
 --------------------------
 Bump Go to 1.26.11 and golang.org/x/net to 0.63.0 to resolve CVEs (#56)

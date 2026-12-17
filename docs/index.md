@@ -1,5 +1,7 @@
 # Redash Provider
 
+!> **This provider is no longer maintained.** We haven't used Redash at Snowplow for some time, and we can't properly maintain a provider that we don't use ourselves. Version 0.9.3 is the final release. There will be no further bug fixes or security updates. You're welcome to [fork the repository](https://github.com/snowplow-devops/terraform-provider-redash) under the Apache 2.0 license.
+
 Terraform provider for managing Redash configurations.
 
 ## Example Usage

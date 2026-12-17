@@ -1,6 +1,15 @@
 # Redash Terraform Provider #
 [![Actions Status][actions-image]][actions] [![Release][release-image]][releases] [![License][license-image]][license]
 
+> [!WARNING]
+> **This repository is being archived and is no longer maintained.**
+>
+> We haven't used Redash at Snowplow for some time, and we can't properly maintain a provider that we don't use ourselves. There will be no further releases, bug fixes or security updates, and we won't be able to respond to issues or pull requests.
+>
+> The code will stay available here, read-only, under the Apache 2.0 license. You're welcome to fork it if you'd like to carry on using or developing it.
+>
+> Thank you to everyone who has used the provider, reported issues or contributed code.
+
 ## Overview ##
 
 Terraform provider for managing Redash configurations.
